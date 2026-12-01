@@ -1,0 +1,39 @@
+/* HIER BEARBEITEN: Einstellungen und 24 Tagesinhalte.
+   url: Internetadresse oder relativer Dateipfad, z. B. "geschenk.pdf".
+   title: kurze Überschrift; text: optionaler Text auf der Kartenrückseite.
+   Leere URL bedeutet: nur Text anzeigen, kein Link wird geöffnet. */
+window.ADVENT = {
+  year: 2026,
+  timeZone: "Europe/Berlin",
+  title: "24 kleine Weihnachtsmomente",
+  subtitle: "Jeden Tag ein Türchen. Jeden Tag eine kleine Überraschung.",
+  background: "winter.svg",
+  autoOpen: true, // true: nach dem Umdrehen automatisch öffnen; false: Link anklicken
+  order: [7, 18, 3, 21, 12, 1, 16, 5, 24, 9, 14, 20, 2, 11, 19, 6, 23, 8, 15, 22, 4, 17, 10, 13],
+  days: {
+     1: { title: "Ein kleiner Adventsgruß", text: "Schön, dass du da bist!", url: "beispiel.html" },
+     2: { title: "", text: "", url: "" },
+     3: { title: "", text: "", url: "" },
+     4: { title: "", text: "", url: "" },
+     5: { title: "", text: "", url: "" },
+     6: { title: "", text: "", url: "" },
+     7: { title: "", text: "", url: "" },
+     8: { title: "", text: "", url: "" },
+     9: { title: "", text: "", url: "" },
+    10: { title: "", text: "", url: "" },
+    11: { title: "", text: "", url: "" },
+    12: { title: "", text: "", url: "" },
+    13: { title: "", text: "", url: "" },
+    14: { title: "", text: "", url: "" },
+    15: { title: "", text: "", url: "" },
+    16: { title: "", text: "", url: "" },
+    17: { title: "", text: "", url: "" },
+    18: { title: "", text: "", url: "" },
+    19: { title: "", text: "", url: "" },
+    20: { title: "", text: "", url: "" },
+    21: { title: "", text: "", url: "" },
+    22: { title: "", text: "", url: "" },
+    23: { title: "", text: "", url: "" },
+    24: { title: "", text: "", url: "" }
+  }
+};
