@@ -5,8 +5,8 @@
 window.ADVENT = {
   year: 2026,
   timeZone: "Europe/Berlin",
-  title: "24 kleine Weihnachtsmomente",
-  subtitle: "Jeden Tag ein Türchen. Jeden Tag eine kleine Überraschung.",
+  title: "Digitaler Adventskalender",
+  subtitle: "Berlin ---> Oberschopfheim",
   background: "winter.svg",
   autoOpen: true, // true: nach dem Umdrehen automatisch öffnen; false: Link anklicken
   order: [7, 18, 3, 21, 12, 1, 16, 5, 24, 9, 14, 20, 2, 11, 19, 6, 23, 8, 15, 22, 4, 17, 10, 13],
