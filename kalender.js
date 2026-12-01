@@ -12,7 +12,7 @@ window.ADVENT = {
   order: [7, 18, 3, 21, 12, 1, 16, 5, 24, 9, 14, 20, 2, 11, 19, 6, 23, 8, 15, 22, 4, 17, 10, 13],
   days: {
      1: { title: "Einen wunderbaren Start in die Adventszeit", text: "", url: "https://www.youtube.com/watch?v=0b7rziDjaNM" },
-     2: { title: "", text: "", url: "" },
+     2: { title: "Dass die nächste Fahrt nach Berlin etwas günstiger wird", text: "", url: "DB_Geschenkgutschein.pdf" },
      3: { title: "", text: "", url: "" },
      4: { title: "", text: "", url: "" },
      5: { title: "", text: "", url: "" },
