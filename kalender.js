@@ -13,7 +13,7 @@ window.ADVENT = {
   days: {
      1: { title: "Einen wunderbaren Start in die Adventszeit", text: "", url: "https://www.youtube.com/watch?v=0b7rziDjaNM" },
      2: { title: "Dass die nächste Fahrt nach Berlin etwas günstiger wird", text: "", url: "DB_Geschenkgutschein.pdf" },
-     3: { title: "Happy Birthday!!!", text: "", url: "" },
+     3: { title: "Happy Birthday!!!", text: "Hast du 27. Februar um 20 Uhr schon etwas vor?", url: "Geheimkonzert.webp" },
      4: { title: "", text: "", url: "" },
      5: { title: "", text: "", url: "" },
      6: { title: "", text: "", url: "" },
