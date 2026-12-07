@@ -18,7 +18,7 @@ window.ADVENT = {
      5: { title: "5. Dezember", text: "Heute wünsche ich dir einfach einen wunderbaren Tag! ", url: "" },
      6: { title: "Frecher Nikolaus", text: "", url: "Nikolaus.jpg" },
      7: { title: "Pettersson kriegt Weihnachtsbesuch", text: "", url: "https://www.zdf.de/video/animation/pettersson-und-findus-112/pettersson-kriegt-weihnachtsbesuch-102" },
-     8: { title: "", text: "", url: "" },
+     8: { title: "Falls du diesen Winter mal etwas Entspannung brauchst :)", text: "", url: "GutscheinTherme.pdf" },
      9: { title: "", text: "", url: "" },
     10: { title: "", text: "", url: "" },
     11: { title: "", text: "", url: "" },
