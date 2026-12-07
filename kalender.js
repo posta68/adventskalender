@@ -17,7 +17,7 @@ window.ADVENT = {
      4: { title: "Kannst du dich daran noch erinnern?", text: "", url: "https://open.spotify.com/intl-de/album/2YvBvVvkgFp7lEwfNOcXKE?si=O1T9RukwS2-UJF0DQzu_fw" },
      5: { title: "5. Dezember", text: "Heute wünsche ich dir einfach einen wunderbaren Tag! ", url: "" },
      6: { title: "Frecher Nikolaus", text: "", url: "Nikolaus.jpg" },
-     7: { title: "", text: "", url: "" },
+     7: { title: "Pettersson kriegt Weihnachtsbesuch", text: "", url: "https://www.zdf.de/video/animation/pettersson-und-findus-112/pettersson-kriegt-weihnachtsbesuch-102" },
      8: { title: "", text: "", url: "" },
      9: { title: "", text: "", url: "" },
     10: { title: "", text: "", url: "" },
