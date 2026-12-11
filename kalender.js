@@ -21,7 +21,7 @@ window.ADVENT = {
      8: { title: "Falls du diesen Winter mal etwas Entspannung brauchst :)", text: "", url: "GutscheinTherme.pdf" },
      9: { title: "Mit offenen Augen durch die Welt...", text: "", url: "https://open.spotify.com/track/5HYolWG5xKG8AeCFEoEv29" },
     10: { title: "Heute mal ein reales Türchen", text: "", url: "https://www.dhl.de/de/privatkunden/pakete-empfangen/verfolgen.html?piececode=00340434791527916089" },
-    11: { title: "", text: "", url: "" },
+    11: { title: "Eine kleine Weihnachtsgeschichte", text: "", url: "https://www.youtube.com/watch?v=0heBFHGcDDw" },
     12: { title: "", text: "", url: "" },
     13: { title: "", text: "", url: "" },
     14: { title: "", text: "", url: "" },
